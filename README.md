@@ -90,7 +90,7 @@
         }
          .btn {
             display: inline-block;
-            background: linear-gradient(135deg, var(--accent-orange), #ea580c);
+            background: linear-gradient(135deg, var(--accent-orange), #FFA000);
             color: white;
             padding: 0.8rem 2rem;
             border-radius: 5px;
@@ -102,36 +102,7 @@
             transform: translateY(-2px);
             box-shadow: 0 4px 20px rgba(249, 115, 22, 0.4);
         }
-        /* Interactive Code Box Demo */
-        .hero-visual {
-            max-width: 45%;
-            width: 100%;
-        }
-        .code-box {
-            background-color:#cc4e00;
-            border-radius: 8px;
-            padding: 1.5rem;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            border: 1px solid #334155;
-        }
-        .code-header {
-            display: flex;
-            gap: 0.5rem;
-            margin-bottom: 1rem;
-        }
-        
-        .code-input {
-            color:#cc4e00 ;
-            font-family: 'Courier New', Courier, monospace;
-            margin-bottom: 1rem;
-        }
-        .code-output {
-            background-color: #0f172a;
-            padding: 1rem;
-            border-radius: 4px;
-            border-left: 4px solid var(--accent-orange);
-            font-family: monospace;
-        }
+       
 
         /* Curriculum Section */
         .curriculum {
