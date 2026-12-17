@@ -194,7 +194,7 @@
 </head>
 <body>
     <nav>
-        <div class="logo">🚀 Learn<span>Jupyter</span></div>
+        <div class="logo">🚀 Learn<span>Jupyter</span>Basics</div>
     </nav>
 
     <section class="hero">
